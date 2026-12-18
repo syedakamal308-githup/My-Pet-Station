@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+pet_station.db
+uploads/*
+!uploads/.gitkeep
+.DS_Store
